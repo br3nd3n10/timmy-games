@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-29T19:14:12Z",
+  "games": [
+    {
+      "id": "hundred-wicks",
+      "name": "A Hundred Wicks",
+      "tagline": "A procession has gone missing in the rain. Follow its last lights.",
+      "description": "Choose one of seven heroes and fight your way down a haunted road, from Moon Bridge to the foot of First Cedar. Every level-up offers a charm that changes how you fight, and every guardian drops gear to take back to Lantern Lodge.\n\nEighteen districts each have their own mission, their own bosses and their own spirits to learn, 105 in all. Go alone, or bring one friend for co-op.",
+      "status": "Playtest",
+      "tags": [
+        "Action roguelike",
+        "Solo",
+        "Two-player co-op"
+      ],
+      "accent": "#a4e8d0",
+      "art": {
+        "hero": {
+          "path": "art/hundred-wicks/hero-92477cdf.webp",
+          "hash": "92477cdf6c900a4b5f2fa6544f3ce06c104c616410d3fae0af10637d1492db9e",
+          "width": 2560,
+          "height": 1440
+        },
+        "logo": {
+          "path": "art/hundred-wicks/logo-a9d38d24.webp",
+          "hash": "a9d38d24b9f0d08077800beb8b82b9f10dd2831eb488e0d58cdf21389c821f96",
+          "width": 1200,
+          "height": 314
+        },
+        "icon": {
+          "path": "art/hundred-wicks/icon-0c42389d.webp",
+          "hash": "0c42389daff4060b8061e8b6f310b93d7aa00e6d91801bbc76e9d5fd5ab3caa6",
+          "width": 256,
+          "height": 256
+        },
+        "screenshots": [
+          {
+            "path": "art/hundred-wicks/1-4a55c2fb.webp",
+            "hash": "4a55c2fb1ef3b127bf4a8c77afe1f864a1c91553000103bb536c5e2126e0553d",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "path": "art/hundred-wicks/2-b3e9c33b.webp",
+            "hash": "b3e9c33b3f1ea47f16104776efd2904ee3fc2971f1c212770aa913adcd38e54b",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "path": "art/hundred-wicks/3-e641cc1a.webp",
+            "hash": "e641cc1a84897d25986c5c449cdcda58d15ab12c24420df5362def2063fc666e",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "path": "art/hundred-wicks/4-e4179a57.webp",
+            "hash": "e4179a578aebc18f9bab27cce4608a8342595b761a5bd431c6eaa13ba9f7530e",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "path": "art/hundred-wicks/5-f1b1fc1c.webp",
+            "hash": "f1b1fc1c6a0faee4c1b448c529bedf453189adc373219be225d394fc2a737760",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "path": "art/hundred-wicks/6-44e7758f.webp",
+            "hash": "44e7758f991f3e952278bc622f4202c325aea48ecb4b353e3860eb161165f791",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      },
+      "saves": [
+        "HundredWicks/Saved/SaveGames"
+      ],
+      "release": {
+        "version": "0.9.1",
+        "build": 1,
+        "publishedAt": "2026-12-29T19:14:12Z",
+        "notes": "Every hero's ultimate has a newly animated spirit, and the bosses hit differently.\n\n- **New ultimates.** Look for the diving falcon, the fox shrine, the moon raven, the seal lion and the regent of Yomi. Try them in an open court.\n- **Clearer boss attacks.** They have new shapes and colors. Red marks on the ground show where a blow will land.\n- **Bamboo Narrows.** You now snap the jaws yourself.\n- **Two-person jobs.** Work opposite sides of the silk loom or the ferryman's scales with a partner for a bonus. Playing alone, move between stations and do both.\n\n## Playing together\n\nBoth of you need 0.9.1 and a fresh **WICKS9** invite.",
+        "manifest": {
+          "asset": {
+            "release": "hundred-wicks-b1",
+            "name": "manifest.json.zst"
+          },
+          "hash": "19712d6871bbdc5da3b7fabdfebd176745dc35924648ec887ca660da7d901f4f",
+          "size": 320443
+        },
+        "installSize": 2236952432,
+        "downloadSize": 1852381257
+      },
+      "history": []
+    }
+  ]
+}
