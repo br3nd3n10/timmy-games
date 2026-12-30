@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T15:27:55Z",
+  "updatedAt": "2026-12-30T18:21:43Z",
   "games": [
     {
       "id": "hundred-wicks",
@@ -76,22 +76,28 @@
         "HundredWicks/Saved/SaveGames"
       ],
       "release": {
-        "version": "0.11.0",
-        "build": 3,
-        "publishedAt": "2026-12-30T15:27:55Z",
-        "notes": "**Your feedback from the first playtest, plus rebuilt maps.**\n\n- **No more auto-run:** attacking while you stand still no longer pulls you to the nearest enemy. Steer toward a foe and your swing still carries you the last step.\n- **Much higher frame rates:** the game skips scenery you can't see, and 4K screens render smarter at the same quality setting. A test fight at 4K went from about 77 to 133 FPS.\n- **Rebuilt roads and hills in all 18 districts:** roads follow the ground and no longer overlap.\n- **Clearer co-op message:** if versions don't match, the game now tells you to update.\n\n**Playing co-op?** Both players need this update and a new invite.",
+        "version": "0.12.0",
+        "build": 4,
+        "publishedAt": "2026-12-30T18:21:43Z",
+        "notes": "**Faster starts, tidier water and three maps that are no longer bare.**\n\n- **Much quicker startup:** on the test PC, a normal start dropped from about 20 seconds to between 6 and 8. The first start after updating may take longer.\n- **Less memory:** the game needs about 5 GB less.\n- **Sanzu Crossing, Thunderhead Ridge and Dawn Archive:** new flowers, grass and rocks, with things to spot like paper umbrellas, lightning scars and reading corners.\n- **Cleaner water edges:** the Harvest Stair canals and the Moonwater pond have proper stone banks.\n\n**Playing co-op?** Both players need this update and a new invite.",
         "manifest": {
           "asset": {
-            "release": "hundred-wicks-b3",
+            "release": "hundred-wicks-b4",
             "name": "manifest.json.zst"
           },
-          "hash": "95198222415b76a3c95150098b10c4aa8ab7393e1c8635432a1e85773ccc9e5b",
-          "size": 676235
+          "hash": "42e06743d9290d920d170ccae34d28397861cfe84e02ec8ff9cdefa34575c75d",
+          "size": 690473
         },
-        "installSize": 4729546952,
-        "downloadSize": 4354901789
+        "installSize": 4780440549,
+        "downloadSize": 4405584259
       },
       "history": [
+        {
+          "version": "0.11.0",
+          "build": 3,
+          "publishedAt": "2026-12-30T15:27:55Z",
+          "notes": "**Your feedback from the first playtest, plus rebuilt maps.**\n\n- **No more auto-run:** attacking while you stand still no longer pulls you to the nearest enemy. Steer toward a foe and your swing still carries you the last step.\n- **Much higher frame rates:** the game skips scenery you can't see, and 4K screens render smarter at the same quality setting. A test fight at 4K went from about 77 to 133 FPS.\n- **Rebuilt roads and hills in all 18 districts:** roads follow the ground and no longer overlap.\n- **Clearer co-op message:** if versions don't match, the game now tells you to update.\n\n**Playing co-op?** Both players need this update and a new invite."
+        },
         {
           "version": "0.10.0",
           "build": 2,
