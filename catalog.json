@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T19:14:12Z",
+  "updatedAt": "2026-12-30T04:28:41Z",
   "games": [
     {
       "id": "hundred-wicks",
@@ -76,22 +76,29 @@
         "HundredWicks/Saved/SaveGames"
       ],
       "release": {
-        "version": "0.9.1",
-        "build": 1,
-        "publishedAt": "2026-12-29T19:14:12Z",
-        "notes": "Every hero's ultimate has a newly animated spirit, and the bosses hit differently.\n\n- **New ultimates.** Look for the diving falcon, the fox shrine, the moon raven, the seal lion and the regent of Yomi. Try them in an open court.\n- **Clearer boss attacks.** They have new shapes and colors. Red marks on the ground show where a blow will land.\n- **Bamboo Narrows.** You now snap the jaws yourself.\n- **Two-person jobs.** Work opposite sides of the silk loom or the ferryman's scales with a partner for a bonus. Playing alone, move between stations and do both.\n\n## Playing together\n\nBoth of you need 0.9.1 and a fresh **WICKS9** invite.",
+        "version": "0.10.0",
+        "build": 2,
+        "publishedAt": "2026-12-30T04:28:41Z",
+        "notes": "**The biggest update yet. Almost everything you see and fight has been redone.**\n\n- **Combat:** new ability effects for all seven heroes, with more weight behind every hit. Six heroes are stronger, so the archer no longer leaves everyone behind.\n- **Charms:** 32 charms in eight kin, with ranks and 16 fusions.\n- **Bosses:** every boss has its own element, its own spells and new stages as its health falls.\n- **Trials:** nine new puzzle types, plus optional finds like the golden moon hare and the tanuki's gamble.\n- **Look and feel:** new lighting, a redesigned display and smoother movement. Press F7 to change graphics.\n\n**Playing co-op?** Both players need this update and a new invite.\n\n**Coming next:** rebuilt roads and hills in every district.",
         "manifest": {
           "asset": {
-            "release": "hundred-wicks-b1",
+            "release": "hundred-wicks-b2",
             "name": "manifest.json.zst"
           },
-          "hash": "19712d6871bbdc5da3b7fabdfebd176745dc35924648ec887ca660da7d901f4f",
-          "size": 320443
+          "hash": "1886a6b18ee9ca284fd0a89bfe3c7811bdfeb4fa846e85f6f814abeb4a628cf3",
+          "size": 637523
         },
-        "installSize": 2236952432,
-        "downloadSize": 1852381257
+        "installSize": 4510549145,
+        "downloadSize": 4113321679
       },
-      "history": []
+      "history": [
+        {
+          "version": "0.9.1",
+          "build": 1,
+          "publishedAt": "2026-12-29T19:14:12Z",
+          "notes": "Every hero's ultimate has a newly animated spirit, and the bosses hit differently.\n\n- **New ultimates.** Look for the diving falcon, the fox shrine, the moon raven, the seal lion and the regent of Yomi. Try them in an open court.\n- **Clearer boss attacks.** They have new shapes and colors. Red marks on the ground show where a blow will land.\n- **Bamboo Narrows.** You now snap the jaws yourself.\n- **Two-person jobs.** Work opposite sides of the silk loom or the ferryman's scales with a partner for a bonus. Playing alone, move between stations and do both.\n\n## Playing together\n\nBoth of you need 0.9.1 and a fresh **WICKS9** invite."
+        }
+      ]
     }
   ]
 }
