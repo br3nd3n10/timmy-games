@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "The first version. Install our games, keep them up to date, and play.",
-  "pub_date": "2026-12-29T19:12:49Z",
+  "version": "1.0.1",
+  "notes": "New game versions now show up within seconds while the launcher is open. Before, it could take 15 minutes.",
+  "pub_date": "2026-12-30T04:57:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTR3VOYTRQVWFUR3JMd243b3BtWUpVK3NqQVNpSUVRMytsV3pYazQ3WmJEdWU5M3AyNW03bG1zbU1qdTFkUEFWdENjRlBNdTQ2NERvajgwc1p0cC9DTUhmeFZSMVp4YUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTcxNTYzCWZpbGU6VGltbXkgTGF1bmNoZXJfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkE5NDNWZjdwY0txT2hENHoyM2cwVWsrVk8zQThyRk5ZWDR6Rk9pRklXTGJVUE9oNEgyWm5wR0hqNFNqNG4vb0NNQklZcXZFbVl1em5KdkhlZXhxdERnPT0K",
-      "url": "https://github.com/br3nd3n10/timmy-games/releases/download/launcher-v1.0.0/Timmy-Launcher-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTR3VOYTRQVWFUR2pXN3lxYU9zVEFubm5jdGFyY0RSZ05IUForNXJZbUZxcmtWMkgrNlNmdGUwNjJEQmdWSlU4UVhtN0p1dmRUbFNPdkplbGJYYWRMYmR6dWcvL1NQWVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2NjQ0CWZpbGU6VGltbXkgTGF1bmNoZXJfMS4wLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xClpVcXZqS1YrRjhtbmpWZUl0WVQ5N3FNcm0ya05CQWxtSzk4bndFRTlLUXNHTVRIMkhOZ2Jhb2ZSQ3BNcVI4ZndRZHJqam1Qbis0UGRXOUh2OUV5aEFRPT0K",
+      "url": "https://github.com/br3nd3n10/timmy-games/releases/download/launcher-v1.0.1/Timmy-Launcher-Setup.exe"
     }
   }
 }
