@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T04:28:41Z",
+  "updatedAt": "2026-12-30T15:27:55Z",
   "games": [
     {
       "id": "hundred-wicks",
@@ -76,22 +76,28 @@
         "HundredWicks/Saved/SaveGames"
       ],
       "release": {
-        "version": "0.10.0",
-        "build": 2,
-        "publishedAt": "2026-12-30T04:28:41Z",
-        "notes": "**The biggest update yet. Almost everything you see and fight has been redone.**\n\n- **Combat:** new ability effects for all seven heroes, with more weight behind every hit. Six heroes are stronger, so the archer no longer leaves everyone behind.\n- **Charms:** 32 charms in eight kin, with ranks and 16 fusions.\n- **Bosses:** every boss has its own element, its own spells and new stages as its health falls.\n- **Trials:** nine new puzzle types, plus optional finds like the golden moon hare and the tanuki's gamble.\n- **Look and feel:** new lighting, a redesigned display and smoother movement. Press F7 to change graphics.\n\n**Playing co-op?** Both players need this update and a new invite.\n\n**Coming next:** rebuilt roads and hills in every district.",
+        "version": "0.11.0",
+        "build": 3,
+        "publishedAt": "2026-12-30T15:27:55Z",
+        "notes": "**Your feedback from the first playtest, plus rebuilt maps.**\n\n- **No more auto-run:** attacking while you stand still no longer pulls you to the nearest enemy. Steer toward a foe and your swing still carries you the last step.\n- **Much higher frame rates:** the game skips scenery you can't see, and 4K screens render smarter at the same quality setting. A test fight at 4K went from about 77 to 133 FPS.\n- **Rebuilt roads and hills in all 18 districts:** roads follow the ground and no longer overlap.\n- **Clearer co-op message:** if versions don't match, the game now tells you to update.\n\n**Playing co-op?** Both players need this update and a new invite.",
         "manifest": {
           "asset": {
-            "release": "hundred-wicks-b2",
+            "release": "hundred-wicks-b3",
             "name": "manifest.json.zst"
           },
-          "hash": "1886a6b18ee9ca284fd0a89bfe3c7811bdfeb4fa846e85f6f814abeb4a628cf3",
-          "size": 637523
+          "hash": "95198222415b76a3c95150098b10c4aa8ab7393e1c8635432a1e85773ccc9e5b",
+          "size": 676235
         },
-        "installSize": 4510549145,
-        "downloadSize": 4113321679
+        "installSize": 4729546952,
+        "downloadSize": 4354901789
       },
       "history": [
+        {
+          "version": "0.10.0",
+          "build": 2,
+          "publishedAt": "2026-12-30T04:28:41Z",
+          "notes": "**The biggest update yet. Almost everything you see and fight has been redone.**\n\n- **Combat:** new ability effects for all seven heroes, with more weight behind every hit. Six heroes are stronger, so the archer no longer leaves everyone behind.\n- **Charms:** 32 charms in eight kin, with ranks and 16 fusions.\n- **Bosses:** every boss has its own element, its own spells and new stages as its health falls.\n- **Trials:** nine new puzzle types, plus optional finds like the golden moon hare and the tanuki's gamble.\n- **Look and feel:** new lighting, a redesigned display and smoother movement. Press F7 to change graphics.\n\n**Playing co-op?** Both players need this update and a new invite.\n\n**Coming next:** rebuilt roads and hills in every district."
+        },
         {
           "version": "0.9.1",
           "build": 1,
